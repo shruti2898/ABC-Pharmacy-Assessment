@@ -2,6 +2,9 @@
 
 A pharmacy medicine management portal with an Angular frontend and an ASP.NET Core Web API backend.
 
+<img width="1911" height="910" alt="image" src="https://github.com/user-attachments/assets/c79cde7f-3ff5-4ff4-9cda-eace30f8834b" />
+
+
 ## Project Structure
 
 - `ClientApp/` - Angular 22 client application
