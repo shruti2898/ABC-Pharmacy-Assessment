@@ -1,0 +1,27 @@
+<mat-sidenav-container class="sidenav-container">
+
+  <mat-sidenav
+    mode="side"
+    opened
+    class="sidenav">
+
+    <div class="logo d-flex align-items-center justify-content-center">
+      <mat-icon>medication</mat-icon>
+      ABC Pharmacy
+    </div>
+
+    <mat-nav-list>
+      <div class="mb-3 cursor-pointer side-list-item" routerLink="/medicines">
+        Medicines
+      </div>
+    </mat-nav-list>
+
+  </mat-sidenav>
+
+  <mat-sidenav-content class="main-content">
+
+    <router-outlet></router-outlet>
+
+  </mat-sidenav-content>
+
+</mat-sidenav-container>

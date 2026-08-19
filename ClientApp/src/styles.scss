@@ -1,0 +1,216 @@
+// Include theming for Angular Material with `mat.theme()`.
+// This Sass mixin will define CSS variables that are used for styling Angular Material
+// components according to the Material 3 design spec.
+// Learn more about theming and how to use it for your application's
+// custom components at https://material.angular.dev/guide/theming
+@use '@angular/material' as mat;
+
+html {
+  height: 100%;
+  @include mat.theme(
+    (
+      color: (
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+      ),
+      typography: Roboto,
+      density: 0,
+    )
+  );
+}
+
+:root {
+
+  /* =========================
+     BRAND COLORS
+     ========================= */
+
+  --color-primary: #0066FF;
+  --color-primary-dark: #0052CC;
+  --color-primary-light: #E8F1FF;
+
+  --color-navy: #01122E;
+  --color-navy-light: #0A2552;
+
+
+  /* =========================
+     STATUS COLORS
+     ========================= */
+
+  --color-success: #16A34A;
+  --color-success-dark: #15803D;
+  --color-success-light: #DCFCE7;
+
+  --color-danger: #EF4444;
+  --color-danger-dark: #DC2626;
+  --color-danger-light: #FEE2E2;
+
+  --color-warning: #F59E0B;
+  --color-warning-dark: #D97706;
+  --color-warning-light: #FEF3C7;
+
+  --color-info: #0EA5E9;
+  --color-info-light: #E0F2FE;
+
+
+  /* =========================
+     MEDICINE STATUS
+     ========================= */
+
+  /* Expiry < 30 days */
+  --color-expiry-bg: #FEE2E2;
+  --color-expiry-text: #991B1B;
+  --color-expiry-border: #FCA5A5;
+
+  /* Quantity < 10 */
+  --color-low-stock-bg-light: #FEF3C7;
+  --color-low-stock-text: #92400E;
+  --color-low-stock-bg: #FCD34D;
+
+
+  /* =========================
+     BACKGROUNDS
+     ========================= */
+
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #F1F5F9;
+  --color-surface-hover: #F8FAFC;
+
+
+  /* =========================
+     TEXT
+     ========================= */
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748B;
+  --color-text-light: #94A3B8;
+  --color-text-white: #FFFFFF;
+
+
+  /* =========================
+     BORDERS
+     ========================= */
+
+  --color-border: #E2E8F0;
+  --color-border-light: #F1F5F9;
+  --color-border-dark: #CBD5E1;
+
+
+  /* =========================
+     INPUTS
+     ========================= */
+
+  --color-input-background: #FFFFFF;
+  --color-input-border: #CBD5E1;
+  --color-input-focus: #0066FF;
+  --color-input-placeholder: #94A3B8;
+
+
+  /* =========================
+     BUTTONS
+     ========================= */
+
+  --color-button-primary: #0066FF;
+  --color-button-primary-hover: #0052CC;
+
+  --color-button-success: #16A34A;
+  --color-button-success-hover: #15803D;
+
+  --color-button-danger: #EF4444;
+  --color-button-danger-hover: #DC2626;
+
+  --color-button-secondary: #F1F5F9;
+  --color-button-secondary-hover: #E2E8F0;
+
+
+  /* =========================
+     SIDEBAR
+     ========================= */
+
+  --color-sidebar: #01122E;
+  --color-sidebar-hover: #0A2552;
+  --color-sidebar-active: #0066FF;
+  --color-sidebar-text: #FFFFFF;
+  --color-sidebar-text-muted: #CBD5E1;
+
+
+  /* =========================
+     TABLE
+     ========================= */
+
+  --color-table-header: #F8FAFC;
+  --color-table-row: #FFFFFF;
+  --color-table-row-hover: #F8FAFC;
+
+  --color-table-expiry: #FEE2E2;
+  --color-table-low-stock: #FEF3C7;
+
+
+  /* =========================
+     SHADOWS
+     ========================= */
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 6px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 10px 25px rgba(15, 23, 42, 0.10);
+
+
+  /* =========================
+     BORDER RADIUS
+     ========================= */
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+
+  /* =========================
+     OVERLAY / MODAL
+     ========================= */
+
+  --color-overlay: rgba(1, 18, 46, 0.5);
+
+
+  /* =========================
+     DISABLED
+     ========================= */
+
+  --color-disabled-background: #E2E8F0;
+  --color-disabled-text: #94A3B8;
+  --color-disabled-border: #CBD5E1;
+}
+
+
+/* =========================================================
+   GLOBAL BASE STYLES
+   ========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  // Default the application to a light color theme. This can be changed to
+  // `dark` to enable the dark color theme, or to `light dark` to defer to the
+  // user's system settings.
+  color-scheme: light;
+
+  // Set a default background, font and text colors for the application using
+  // Angular Material's system-level CSS variables. Learn more about these
+  // variables at https://material.angular.dev/guide/system-variables
+  background-color: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
+  font: var(--mat-sys-body-medium);
+
+  // Reset the user agent margin.
+  margin: 0;
+  height: 100%;
+}
+/* You can add global styles to this file, and also import other style files */
+
+.cursor-pointer {
+  cursor: pointer !important;
+}

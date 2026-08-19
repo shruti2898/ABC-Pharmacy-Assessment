@@ -1,0 +1,43 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+.sidenav-container {
+  height: 100vh;
+  width: 100%;
+}
+
+.sidenav {
+  width: 250px;
+  padding: 16px;
+  box-sizing: border-box;
+  background-color: var(--color-navy);
+  color: var(--color-primary-light);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.main-content {
+  height: 100vh;
+  overflow-y: auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.side-list-item {
+  height: 25px;
+  display: flex;
+  align-items: center;
+}
+.side-list-item:hover {
+    background-color: var(--color-sidebar-hover);
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}

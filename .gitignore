@@ -1,0 +1,33 @@
+# Build output
+**/bin/
+**/obj/
+ClientApp/dist/
+ClientApp/.angular/cache/
+
+# Node dependencies
+ClientApp/node_modules/
+
+# IDE and user-specific files
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.user
+*.suo
+
+# Local environment and secrets
+*.env
+*.env.*
+!.env.example
+!.env.*.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+

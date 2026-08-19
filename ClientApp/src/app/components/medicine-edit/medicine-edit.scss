@@ -1,0 +1,14 @@
+input, textarea{
+    width: 50%;
+}
+
+.medicine-field {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin-bottom: 10px;
+
+    label {
+        width: 10%;
+    }
+}

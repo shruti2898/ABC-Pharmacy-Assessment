@@ -1,0 +1,84 @@
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Medicine Details</h2>
+    <div class="actions text-decoration-none">
+        <a matButton [routerLink]="['/medicines']"> Back</a>
+    </div>
+</div>
+
+@if (medicine$ | async; as medicine) {
+    <div class="container">
+        <div class="row mb-2">
+            <div class="col-2">
+                <strong>Name:</strong>
+            </div>
+            <div class="col-8">
+                {{ medicine?.name }}
+            </div>
+        </div>
+        <div class="row mb-2">
+            <div class="col-2">
+                <strong>Notes:</strong>
+            </div>
+            <div class="col-8">
+                {{ medicine?.notes }}
+            </div>
+        </div>
+        <div class="row mb-2">
+            <div class="col-2">
+                <strong>Brand:</strong>
+            </div>
+            <div class="col-8">
+                {{ medicine?.brand }}
+            </div>
+        </div>
+        <div class="row mb-2">
+            <div class="col-2">
+                <strong>Expiry Date:</strong>
+            </div>
+            <div class="col-8">
+                <span class="me-2">
+                    {{ medicine?.expiryDate | date }}
+                </span>
+                @let daysLeft = getDaysUntilExpiry(medicine?.expiryDate);
+                @if (daysLeft <= 0) {
+                    <span class="badge expired">Expired </span>
+                } @else if (daysLeft <= 30) {
+                    <span class="badge expiring-soon">Expiring in {{ daysLeft }} days</span>
+                }
+            </div>
+            <div class="row mb-2 mt-2">
+                <div class="col-2">
+                    <strong>Quantity:</strong>
+                </div>
+                <div class="col-8 d-flex align-items-center ps-3">
+                    <span class="me-2">
+                        {{ medicine?.quantity }}
+                    </span>
+                    @if (medicine?.quantity <= 0) {
+                        <span class="badge out-of-stock">Out of Stock</span>
+                    }
+                    @else if (medicine?.quantity <= 10) {
+                        <span class="badge low-stock">Low Stock</span>
+                    }
+                </div>
+            </div>
+            <div class="row mb-2">
+                <div class="col-2">
+                    <strong>Price:</strong>
+                </div>
+                <div class="col-8 ps-3">
+                    {{ medicine?.price }} INR
+                </div>
+            </div>
+         
+            <div class="d-flex justify-content-start align-items-center mt-3">
+                <button matButton="filled" class="edit me-3" (click)="onEdit()">
+                        Edit
+                </button>
+                <button matButton class="delete" (click)="onDelete()">
+                        Delete
+                </button>
+            </div>
+        </div>
+    </div>
+}

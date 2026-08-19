@@ -1,0 +1,119 @@
+[
+  {
+    "Id": 1,
+    "Name": "Paracetamol",
+    "Notes": "Used for fever and mild pain relief",
+    "ExpiryDate": "2027-03-15T00:00:00",
+    "Quantity": 500,
+    "Price": 25.00,
+    "Brand": "Crocin"
+  },
+  {
+    "Id": 2,
+    "Name": "Ibuprofen",
+    "Notes": "Anti-inflammatory, used for pain and swelling",
+    "ExpiryDate": "2026-11-20T00:00:00",
+    "Quantity": 5,
+    "Price": 35.50,
+    "Brand": "Brufen"
+  },
+  {
+    "Id": 4,
+    "Name": "Azithromycin",
+    "Notes": "Antibiotic for respiratory infections",
+    "ExpiryDate": "2027-01-05T00:00:00",
+    "Quantity": 150,
+    "Price": 120.75,
+    "Brand": "Azithral"
+  },
+  {
+    "Id": 5,
+    "Name": "Cetirizine",
+    "Notes": "Antihistamine for allergies",
+    "ExpiryDate": "2027-06-30T00:00:00",
+    "Quantity": 400,
+    "Price": 18.20,
+    "Brand": "Zyrtec"
+  },
+  {
+    "Id": 6,
+    "Name": "Omeprazole",
+    "Notes": "Reduces stomach acid, treats acid reflux",
+    "ExpiryDate": "2026-09-12T00:00:00",
+    "Quantity": 10,
+    "Price": 60.00,
+    "Brand": "Omez"
+  },
+  {
+    "Id": 7,
+    "Name": "Metformin",
+    "Notes": "Used to manage type 2 diabetes",
+    "ExpiryDate": "2027-02-28T00:00:00",
+    "Quantity": 350,
+    "Price": 40.30,
+    "Brand": "Glucophage"
+  },
+  {
+    "Id": 8,
+    "Name": "Atorvastatin",
+    "Notes": "Lowers cholesterol levels",
+    "ExpiryDate": "2026-12-18T00:00:00",
+    "Quantity": 180,
+    "Price": 95.60,
+    "Brand": "Lipitor"
+  },
+  {
+    "Id": 10,
+    "Name": "Pantoprazole",
+    "Notes": "Treats acid-related stomach disorders",
+    "ExpiryDate": "2026-10-08T00:00:00",
+    "Quantity": 280,
+    "Price": 55.90,
+    "Brand": "Pantocid"
+  },
+  {
+    "Id": 11,
+    "Name": "Losartan",
+    "Notes": "Used to treat hypertension",
+    "ExpiryDate": "2027-05-14T00:00:00",
+    "Quantity": 190,
+    "Price": 48.75,
+    "Brand": "Cozaar"
+  },
+  {
+    "Id": 12,
+    "Name": "Aspirin",
+    "Notes": "Pain reliever and blood thinner",
+    "ExpiryDate": "2026-07-25T00:00:00",
+    "Quantity": 600,
+    "Price": 12.50,
+    "Brand": "Ecosprin"
+  },
+  {
+    "Id": 13,
+    "Name": "Ciprofloxacin",
+    "Notes": "Antibiotic for bacterial infections",
+    "ExpiryDate": "2027-08-09T00:00:00",
+    "Quantity": 160,
+    "Price": 78.20,
+    "Brand": "Ciplox"
+  },
+  {
+    "Id": 14,
+    "Name": "Ranitidine",
+    "Notes": "Reduces stomach acid production",
+    "ExpiryDate": "2026-06-17T00:00:00",
+    "Quantity": 240,
+    "Price": 22.00,
+    "Brand": "Zantac"
+  },
+  {
+    "Id": 15,
+    "Name": "Domperidone",
+    "Notes": "Treats nausea and vomiting",
+    "ExpiryDate": "2027-09-30T00:00:00",
+    "Quantity": 210,
+    "Price": 38.60,
+    "Brand": "Motilium"
+  }
+]

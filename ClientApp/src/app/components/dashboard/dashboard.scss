@@ -1,0 +1,96 @@
+.btn-success {
+  --mdc-filled-button-container-color: var(--color-success);
+  --mdc-filled-button-label-text-color: #fff;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 350px;
+  height: 42px;
+
+  border: 1px solid var(--color-input-border);
+  border-radius: 8px;
+  background: #fff;
+
+  &:focus-within {
+    border-color: var(--color-input-focus);
+  }
+
+  .search-icon {
+    margin-left: 12px;
+    color: var(--color-text-light);
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+  }
+
+  input {
+    flex: 1;
+    height: 100%;
+    padding: 0 40px 0 10px;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-size: 14px;
+
+    &::placeholder {
+      color: var( --color-input-placeholder);
+    }
+  }
+
+  .clear-button {
+    position: absolute;
+    right: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+    color: var(--color-text-light);
+
+    cursor: pointer;
+
+    &:hover {
+      color: #212529;
+    }
+
+    mat-icon {
+      font-size: 18px;
+      width: 18px;
+      height: 18px;
+    }
+  }
+}
+
+.expired {
+    background-color: var(--color-danger-light);
+    color: var(--color-danger);
+}
+
+.expiring-soon {
+    background-color: var(--color-danger-light);
+}
+
+.out-of-stock {
+    background-color: var(--color-warning-light);
+    color: var(--color-danger);
+}
+
+.low-stock {
+    background-color: var(--color-warning-light);
+}
+
+.medicine-name {
+    cursor: pointer;
+    color: var(--color-primary);
+}

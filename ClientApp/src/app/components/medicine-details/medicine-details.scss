@@ -1,0 +1,27 @@
+.expired {
+    background-color: var(--color-expiry-bg);
+    color: var(--color-expiry-text);
+}
+
+.expiring-soon {
+    background-color: var(--color-expiry-bg);
+    color: var(--color-text-primary);
+}
+
+.low-stock {
+    background-color: var(--color-low-stock-bg-light);
+    color: var(--color-text-primary);
+}
+
+.out-of-stock {
+    background-color: var(--color-low-stock-bg);
+    color: var(--color-low-stock-text);
+}
+
+.edit {
+    color: var(--color-primary-dark);
+}
+
+.delete {
+    color: var(--color-danger);
+}

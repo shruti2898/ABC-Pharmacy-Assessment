@@ -1,0 +1,86 @@
+<div class="d-flex justify-content-between align-items-center">
+    <h2>Medicines</h2>
+    <button matButton="filled" routerLink="/medicines/add">
+        Add Medicine
+    </button>
+</div>
+
+@let dataSource = dataSource$ | async;
+@if (dataSource) {
+<div class="d-flex justify-content-between align-items-center mt-3">
+    <div class="search-container d-flex align-items-center">
+        <div class="search-box me-2">
+            <mat-icon class="search-icon">search</mat-icon>
+
+            <input
+                type="text"
+                [(ngModel)]="searchText"
+                placeholder="Search medicines..."
+            />
+
+            @if (searchText) {
+                <button
+                type="button"
+                class="clear-button"
+                (click)="clearSearch()"
+                aria-label="Clear search">
+                <mat-icon>close</mat-icon>
+                </button>
+            }
+        </div>
+        <button matButton (click)="onSearch()">
+            Search
+        </button>
+    </div>
+
+
+    <span>Total Medicines: {{ dataSource.total }}</span>
+</div>
+
+@if(dataSource.total == 0)
+{
+    <div class="empty-result w-100 d-flex align-items-center justify-content-center h-50">
+        <p class="text-secondary">
+            No data found.
+        </p>
+    </div>
+}
+@else {
+    <table mat-table [dataSource]="dataSource.medicines" class="mat-shadow-2">
+        <ng-container matColumnDef="name">
+            <th mat-header-cell *matHeaderCellDef> Medicine Name</th>
+            <td mat-cell *matCellDef="let element" [routerLink]="['/medicines', element.id]" class="medicine-name"> {{element.name}} </td>
+        </ng-container>
+            <ng-container matColumnDef="brand">
+            <th mat-header-cell *matHeaderCellDef> Brand</th>
+            <td mat-cell *matCellDef="let element"> {{element.brand}} </td>
+        </ng-container>
+            <ng-container matColumnDef="expiryDate">
+            <th mat-header-cell *matHeaderCellDef> Expiry Date</th>
+            <td mat-cell *matCellDef="let element" class="expiry-date">{{ element.expiryDate | date }}</td>
+        </ng-container>
+            <ng-container matColumnDef="quantity">
+            <th mat-header-cell *matHeaderCellDef> Quantity</th>
+            <td mat-cell *matCellDef="let element" class="quantity">
+                {{element.quantity}}
+            </td>
+        </ng-container>
+            <ng-container matColumnDef="price">
+            <th mat-header-cell *matHeaderCellDef> Price</th>
+            <td mat-cell *matCellDef="let element"> {{element.price}} </td>
+        </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;" [ngClass]="getMedicineBackgroundClass(row)"></tr>
+    </table>
+
+
+    <mat-paginator
+        [length]="dataSource.total"
+        [pageSize]="pageSize"
+        [pageIndex]="pageIndex"
+        [pageSizeOptions]="[5, 10, 25, 50]"
+        (page)="onPageChange($event)">
+    </mat-paginator>
+    }
+}
